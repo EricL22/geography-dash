@@ -1,0 +1,25 @@
+Los Angeles:United States of America;-194;38;The largest city in California, and indeed, the largest population center on the west coast of the United States. Famous for its tourist attractions and beaches.#
+San Francisco:United States of America;-197;45;Established as a large port city, famous for attractions such as the Golden Gate Bridge.#
+Sarajevo:Bosnia and Herzegovina;-17.8;54.5;The capital of Bosnia and Herzegovina.#
+Washington, DC:United States of America;-139;46.5;The capital of the United States of America.#
+Mexico City:Mexico;-175.1;16;The capital of the United Mexican States.#
+Juba:Sudan;3;-6;Lying on territory contested by Sudan, this population center serves as the headquarters of the separatist South Sudanese government.#
+Boston:United States of America;-129;52;Boston is the capital and most populous city of the Commonwealth of Massachusetts in the United States. Its rich history attracts many tourists, with Faneuil Hall alone drawing more than 20 million visitors per year. Boston's many firsts include the United States' first public park (Boston Common, 1634), first public or state school (Boston Latin School, 1635) and first subway system (Tremont Street subway, 1897). Today, Boston is a thriving center of scientific research. The Boston area's many colleges and universities make it a world leader in higher education, including law, medicine, engineering and business, and the city is considered to be a global pioneer in innovation and entrepreneurship, with nearly 5,000 startups.#
+Rome:Italy;-25;52;The ancient capital of the Roman Empire, it forms the center of European civilization. Now part of the Republic of Italy, it serves as a popular tourist attraction for its artistic legacy.#
+San Marino:San Marino;-25;54;A city state supposedly established by a monk who wanted to escape the persecution of the Roman Empire. It is now little more than an object of interest for religious retreat.#
+Bern:Switzerland;-30.5;59;The capital of Switzerland.#
+Vienna:Austria;-21;61;The capital of Austria, renowned for its musical heritage.#
+Prague:Czechia;-23;64;The capital of the Czech Republic, famous for tourist destinations such as the Hradschin castle.#
+Berlin:Germany;-25;67.8;The capital of Germany, known for attractions such as the Brandenburg Gate. It also contains the Berlin Wall, a symbol of its once ideologically divided past.#
+Amsterdam:Netherlands;-34;67.7;The capital of the Netherlands.#
+Brussels:Belgium;-35;65;The capital of Belgium.#
+Luxembourg:Luxembourg;-33;63.5;A tiny principality, once part of the Holy Roman Empire and later the Netherlands, it is one of the smallest countries in Europe.#
+Paris:France;-37.5;61.7;The capital of France, and serves as the cultural capital of Europe. Famous for attractions such as the Eiffel Tower.#
+London:United Kingdom;-40;66;The capital of the United Kingdom, an empire on which the sun never sets... or so we hope.#
+Dublin:Ireland;-47.5;68.7;The capital of Ireland, a state which declared independence from the United Kingdom nearly a hundred years ago.#
+Madrid:Spain;-45;49;The capital of Spain.#
+Lisbon:Portugal;-52.5;47;The capital of Portugal.#
+Athens:Greece;-11;46;The capital of the Hellenic Republic, the birthplace of European civilization.#
+Istanbul:Turkey;-4.5;50;One of the most sought after cities in Europe due to its strategic position, it once served as the capital of the Byzantine and Ottoman empires. Though not a capital anymore, it remains the most populous city in the Republic of Turkey, and indeed, all of Europe.#
+Beijing:China;108;47.6;Lying on the Yellow River, this is the capital of the People's Republic of China and the birthplace of Chinese civilization.#
+Tokyo:Japan;139.5;42.3;The capital of Japan.#
